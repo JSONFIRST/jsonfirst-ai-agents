@@ -1,0 +1,33 @@
+{
+  "name": "jsonfirst-ai-agents",
+  "version": "1.0.0",
+  "description": "JSONFIRST governance layer for AI agents — parse, validate and route natural language intent before any agent executes an action",
+  "main": "index.js",
+  "keywords": [
+    "ai-agents",
+    "llm",
+    "agent-framework",
+    "ai-automation",
+    "prompt-engineering",
+    "jsonfirst",
+    "jdon",
+    "structured-output",
+    "json-intent",
+    "multi-agent",
+    "ai-orchestration",
+    "agent-orchestration",
+    "llm-agents",
+    "autonomous-agents"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "JSONFIRST",
+    "email": "support@jsonfirst.com",
+    "url": "https://jsonfirst.com"
+  },
+  "homepage": "https://jsonfirst.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jsonfirst/jsonfirst-ai-agents"
+  }
+}
